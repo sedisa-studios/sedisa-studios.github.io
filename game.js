@@ -28,7 +28,7 @@
     const show = (v, play) => {
       title.textContent = v.title; screen.textContent = '';
       for (const b of picks.children) b.setAttribute('aria-pressed', b.dataset.id === v.id);
-      if (play) rest.forEach(f => f(box)); now = v;
+      if (play) { rest.forEach(f => f(box)); window.goatcounter?.count?.({ path: 'Video: ' + v.title, title: 'Video: ' + v.title, event: true }); } now = v;
       if (play && location.protocol !== 'file:') { const f = document.createElement('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&playsinline=1`; f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin'; f.title = v.title; screen.append(f); return; }
       if (play) open('https://www.youtube.com/watch?v=' + v.id, '_blank');   // (YouTube refuses to play inside a page opened from disk)
       const b = document.createElement('button'), i = document.createElement('img'); b.setAttribute('aria-label', 'Play: ' + v.title); i.src = `media/videos/${v.id}.jpg`; i.alt = ''; b.append(i); b.insertAdjacentHTML('beforeend', PLAY); b.onclick = () => show(v, true); screen.append(b);
@@ -42,7 +42,7 @@
 // The seven peoples
 (() => {
   const all = [...document.querySelectorAll('.one')], said = document.querySelector('.said');
-  const open = one => { for (const o of all) { o.classList.toggle('on', o === one); o.querySelector('button').setAttribute('aria-expanded', o === one); } said.innerHTML = one.querySelector('.say').innerHTML; };
+  const open = one => { for (const o of all) { o.classList.toggle('on', o === one); o.querySelector('button').setAttribute('aria-expanded', o === one); } said.innerHTML = one.querySelector('.say').innerHTML; for (const a of said.querySelectorAll('[data-goatcounter-bound]')) a.removeAttribute('data-goatcounter-bound'); window.goatcounter?.bind_events?.(); }   // (a copy is counted as its own button);
   for (const o of all) o.querySelector('button').onclick = () => open(o);
   open(all[0]);
 })();
