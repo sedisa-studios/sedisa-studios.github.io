@@ -1,0 +1,43 @@
+// made by tools/videos.mjs
+window.VIDEOS = {
+ "long": [
+  {
+   "id": "kagRxjmYYq8",
+   "title": "You asked for better graphics, so here they are"
+  },
+  {
+   "id": "x0M0I1fD3_Y",
+   "title": "First Look Trailer"
+  },
+  {
+   "id": "OF0ZAxW_kMc",
+   "title": "Gameplay Trailer"
+  }
+ ],
+ "short": [
+  {
+   "id": "SzJLIgAF0xo",
+   "title": "My free demo just got its first big update"
+  },
+  {
+   "id": "4LOobsSkYZg",
+   "title": "I moved my omens from 2D to 3D"
+  },
+  {
+   "id": "uAgGanLCDww",
+   "title": "I gave my armies a new look"
+  },
+  {
+   "id": "I6oKcl9EMo0",
+   "title": "The Romans had one weird trick against elephants"
+  },
+  {
+   "id": "A516YTebfBY",
+   "title": "Life at Sea as a Roman soldier"
+  },
+  {
+   "id": "p80f4p2v6Ck",
+   "title": "Ancient battles in rain, snow and desert"
+  }
+ ]
+};

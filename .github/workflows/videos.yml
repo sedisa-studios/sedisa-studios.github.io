@@ -1,0 +1,22 @@
+# GitHub looks at the channel every evening and puts new public videos and Shorts on the page.
+name: Videos
+on:
+  schedule: [{ cron: '30 18 * * *' }]
+  workflow_dispatch:
+permissions: { contents: write, pages: write }
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tools/videos.mjs
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git config user.name "SedIsa Studios"
+          git config user.email "280334175+Sandmeister-ishf@users.noreply.github.com"
+          git add videos.js media/videos
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "New videos on the page"
+          git push
+          # (a push made by this check does not rebuild the site by itself)
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
