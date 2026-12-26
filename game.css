@@ -72,6 +72,7 @@ p { margin: 0; text-wrap: pretty; }
 /* the pictures are pixel art, 370 × 247: shown at twice that, or three times on a big screen, never in between */
 .stage { --k: 2; } @media (min-width: 1760px) { .stage { --k: 3; } }
 .one { flex: 1 1 0; min-width: 0; transition: flex-basis .4s ease, flex-grow .4s ease; } .one.on { flex: 0 1 calc(370px * var(--k)); }
+.stage { overflow-x: clip; } @media (min-width: 821px) and (max-width: 1240px) { .one.on { flex-basis: 44vw; } }
 .one button { display: block; width: 100%; }
 .pic { display: block; position: relative; overflow: hidden; height: calc(247px * var(--k) + 4px); border-bottom: 4px solid var(--bronze); } .one:hover .pic { border-color: var(--soft); } .one.on .pic { border-color: var(--gold); }
 .pic img { position: absolute; top: 0; left: 50%; width: calc(370px * var(--k)); max-width: none; height: calc(247px * var(--k)); margin-left: calc(-185px * var(--k)); image-rendering: pixelated; transform: translateX(calc(var(--at) * var(--k) * -1px)); transition: transform .4s ease; } .one.on .pic img { transform: none; }
@@ -80,6 +81,8 @@ p { margin: 0; text-wrap: pretty; }
 .one .say { display: none; }
 .said { min-height: 170px; padding-top: 26px; text-align: center; display: grid; gap: 20px; justify-items: center; align-content: start; }
 .said p { font-size: clamp(24px, 2.2vw, 32px); line-height: 1.3; text-wrap: balance; } .later { color: var(--soft); font-style: italic; }
+
+@media (min-width: 821px) and (max-width: 1240px) { .name { font-size: clamp(11.5px, 1.25vw, 14px); } }
 
 /* the sunset before the city: the same picture that waits on itch.io */
 .sunset { position: relative; height: min(79.69vw, 1100px); background: #e07c44 url(media/sunset.webp) 50% 0 / 100% auto no-repeat; }
