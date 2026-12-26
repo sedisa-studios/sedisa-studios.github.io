@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SedIsa Studios</title>
+<meta name="description" content="SedIsa Studios is a one-person game studio in the Netherlands, making the grand strategy game Imperium Invictum.">
+<meta property="og:title" content="SedIsa Studios">
+<meta property="og:image" content="https://sedisa-studios.github.io/img/share.png">
+<link rel="canonical" href="https://sedisa-studios.github.io/">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face { font-family: Manrope; src: url(Manrope-var.ttf); font-weight: 200 800; font-display: swap; }
+:root { --ink: #17171b; --paper: #f4f3ef; --soft: #b4b3ad; --line: #34343b; --mark: #e8552d; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ink); color: var(--paper); font: 400 18px/1.6 Manrope, system-ui, sans-serif; }
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+header.wrap { padding-top: 72px; padding-bottom: 64px; }
+header img { width: 340px; margin-left: -4px; }
+h1 { font-weight: 300; font-size: clamp(32px, 5vw, 54px); line-height: 1.15; letter-spacing: -.02em; margin: 56px 0 16px; text-wrap: balance; }
+h1 b { font-weight: 800; }
+.lede { color: var(--soft); max-width: 36em; margin: 0; }
+.game { position: relative; }
+.game .pic { width: 100%; height: clamp(420px, 44vw, 700px); object-fit: cover; object-position: 50% 30%; }
+.game .word { position: absolute; left: 0; right: 0; bottom: 24px; margin: auto; width: min(520px, 78vw); }
+h2 { font-weight: 800; font-size: 30px; line-height: 1.25; letter-spacing: -.01em; margin: 0 0 12px; }
+.about { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; padding: 64px 0 48px; align-items: start; }
+.about p { margin: 0 0 14px; }
+.go { display: grid; gap: 12px; }
+.go a { display: block; padding: 15px 20px; border: 1px solid var(--line); text-decoration: none; font-weight: 700; }
+.go a:first-child { background: var(--mark); border-color: var(--mark); color: var(--ink); }
+.go a:hover, .go a:focus-visible { border-color: var(--paper); }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.shots figure { margin: 0; }
+.shots figcaption { color: var(--soft); font-size: 15px; padding-top: 8px; }
+.contact { padding: 80px 0 72px; }
+.contact a { text-decoration-color: var(--mark); text-underline-offset: 5px; text-decoration-thickness: 2px; }
+.contact ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 36px; }
+footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--soft); font-size: 15px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 6px 28px; }
+@media (max-width: 760px) { header.wrap { padding-top: 40px; padding-bottom: 44px; } header img { width: 240px; } h1 { margin-top: 40px; } .game .pic { height: 360px; object-position: 42% 30%; } .about { grid-template-columns: 1fr; gap: 28px; padding: 44px 0 40px; } .shots { grid-template-columns: 1fr; } .contact { padding: 56px 0; } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <img src="sedisa-studios-on-dark.svg" alt="SedIsa Studios">
+  <h1>A small studio making <b>big strategy games.</b></h1>
+  <p class="lede">SedIsa Studios is a one-person game studio in the Netherlands. Our first game takes you to the ancient Mediterranean.</p>
+</header>
+
+<main>
+  <section class="game" aria-label="Imperium Invictum">
+    <img class="pic" src="img/game.jpg" alt="Roman soldiers fight Carthage's war elephants">
+    <img class="word" src="img/wordmark.png" alt="Imperium Invictum">
+  </section>
+  <div class="wrap">
+    <div class="about">
+      <div>
+        <h2>Rule Rome. Then lead its battles.</h2>
+        <p>Imperium Invictum is a grand strategy game. Run your state turn by turn, deal with your Senate and your neighbours, and take command yourself when the armies meet: on land, at sea and at the walls of a city.</p>
+        <p>The demo lets you play the first 20 turns as Rome. The full game, with seven peoples to lead, is planned for 2027.</p>
+      </div>
+      <div class="go">
+        <a href="https://sedisa.itch.io/imperium-invictum">Play the free demo</a>
+        <a href="https://www.youtube.com/watch?v=OF0ZAxW_kMc">Watch the trailer</a>
+      </div>
+    </div>
+    <div class="shots">
+      <figure><img src="img/map.jpg" alt="The campaign map of Italy"><figcaption>The campaign map</figcaption></figure>
+      <figure><img src="img/sea.jpg" alt="Two fleets board each other's ships"><figcaption>Sea battles</figcaption></figure>
+      <figure><img src="img/siege.jpg" alt="Roman soldiers storm a city wall"><figcaption>Sieges</figcaption></figure>
+    </div>
+    <section class="contact">
+      <h2>Get in touch</h2>
+      <ul>
+        <li><a href="mailto:sed-isa@hotmail.com">sed-isa@hotmail.com</a></li>
+        <li><a href="https://www.youtube.com/@SedIsaStudios">YouTube</a></li>
+        <li><a href="https://sedisa.itch.io/imperium-invictum">itch.io</a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer><div class="wrap"><span>© 2026 SedIsa Studios, a trade name of SedIsa Benelux</span><span>Zwaardenburg 3, 3437 RH Nieuwegein, the Netherlands</span><span>KVK 78022320</span><a href="https://sandmeister-ishf.github.io/imperiuminvictum-privacy/">Privacy policy of the game</a></div></footer>
+</body>
+</html>
