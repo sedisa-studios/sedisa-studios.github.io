@@ -115,6 +115,8 @@ footer .facts { display: flex; flex-wrap: wrap; gap: 4px 28px; } footer a { text
   .sunset { height: 560px; background-size: auto 100%; } .sunset .acts { padding: 0 20px; top: auto; bottom: 34px; }
   footer .wrap { grid-template-columns: 1fr; } footer .facts { flex-direction: column; }
 }
+/* three buttons beside the logo on a phone */
+@media (max-width: 440px) { .links { gap: 6px; flex: none; } .links a { padding: 10px 8px; } .links svg { width: 22px; height: 22px; } .eave .studio { object-fit: contain; object-position: left center; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .one { transition: none; } }
 .mail { white-space: nowrap; }
 
