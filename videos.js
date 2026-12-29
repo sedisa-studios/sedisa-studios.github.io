@@ -16,6 +16,10 @@ window.VIDEOS = {
  ],
  "short": [
   {
+   "id": "0XG9wS9wInY",
+   "title": "They switched sides for soap"
+  },
+  {
    "id": "HBJxsom8tAk",
    "title": "He ignored the omens. The omens came back"
   },
