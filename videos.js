@@ -2,6 +2,10 @@
 window.VIDEOS = {
  "long": [
   {
+   "id": "YwoXd4Ziz6A",
+   "title": "Looking back at 2026: how my strategy game progressed"
+  },
+  {
    "id": "kagRxjmYYq8",
    "title": "You asked for better graphics, so here they are"
   },
@@ -15,6 +19,10 @@ window.VIDEOS = {
   }
  ],
  "short": [
+  {
+   "id": "VN_6JiYdBzY",
+   "title": "The circle in the sand"
+  },
   {
    "id": "0XG9wS9wInY",
    "title": "They switched sides for soap"
