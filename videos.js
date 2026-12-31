@@ -20,6 +20,14 @@ window.VIDEOS = {
  ],
  "short": [
   {
+   "id": "2e6nP8xsr1I",
+   "title": "The honey that beat the Romans"
+  },
+  {
+   "id": "2cgSCRAQOb4",
+   "title": "You asked, so I built it: make your general your own"
+  },
+  {
    "id": "VN_6JiYdBzY",
    "title": "The circle in the sand"
   },
