@@ -43,6 +43,7 @@ p { margin: 0; text-wrap: pretty; }
 .call h1 { text-wrap: balance; font-weight: 700; font-size: clamp(32px, 3.3vw, 50px); line-height: 1.12; margin: 0 0 14px; }
 .call h1, .call p { color: var(--cream); text-shadow: 2px 0 #1a0d04, -2px 0 #1a0d04, 0 2px #1a0d04, 0 -2px #1a0d04, 1.5px 1.5px #1a0d04, -1.5px 1.5px #1a0d04, 1.5px -1.5px #1a0d04, -1.5px -1.5px #1a0d04; }
 .call p { text-wrap: balance; font-size: 22px; font-weight: 600; margin: 14px 0 22px; }
+.call .get { font-size: 19px; margin: 14px 0 0; } .get a { color: inherit; text-decoration-color: var(--gold); text-underline-offset: 5px; } .get a:hover { color: var(--gold); }
 .acts { display: flex; gap: 14px; justify-content: flex-end; flex-wrap: wrap; }
 
 /* the porch, with the videos: a long one to choose at the left, a Short at the right */
