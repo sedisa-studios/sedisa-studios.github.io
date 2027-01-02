@@ -1,16 +1,17 @@
-# GitHub looks at the channel every evening and puts new public videos and Shorts on the page.
+# GitHub looks at the channel every hour, puts new public videos and Shorts on the page and posts them in the Discord server.
 name: Videos
 on:
-  schedule: [{ cron: '30 18 * * *' }]
+  schedule: [{ cron: '23 * * * *' }]   # (once a day at 18:30 UTC ran five hours late: GitHub starts these when it has room)
   workflow_dispatch:
 permissions: { contents: write, pages: write }
+concurrency: videos
 jobs:
   videos:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: node tools/videos.mjs
-      - env: { GH_TOKEN: '${{ github.token }}' }
+      - env: { GH_TOKEN: '${{ github.token }}', DISCORD_WEBHOOK: '${{ secrets.DISCORD_WEBHOOK }}' }
         run: |
           git config user.name "SedIsa Studios"
           git config user.email "280334175+Sandmeister-ishf@users.noreply.github.com"
@@ -20,3 +21,4 @@ jobs:
           git push
           # (a push made by this check does not rebuild the site by itself)
           gh api -X POST "repos/${{ github.repository }}/pages/builds"
+          node tools/discord.mjs
